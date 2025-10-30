@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitorFerreiraDiamantino561902</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+
+    <div class="container mt-5 ">
+        <header class="text-center mb-4 bg-dark p-4 rounded-3 text-white">
+            <h1>Checkpoint 06</h1>
+            <p class="lead">Produtos da Apple</p>
+        </header>
+
+        <main>
+            <section class="card p-4 shadow-sm">
+                <h2 class="h4">Confirmar Venda</h2>
+                <form id="form">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="nome-cliente" class="form-label">Seu Nome: </label>
+                            <input type="text" class="form-control" id="nome-cliente" 
+                                   placeholder="Ex: Vitor Ferreira Diamantino" required autofocus 
+                                   >
+                        </div>
+                        
+                        <div class="col-md-6 mb-3">
+                            <label for="email-cliente" class="form-label">Email: </label>
+                            <input type="email" class="form-control" id="email-cliente" 
+                                   placeholder="email@exemplo.com" 
+                                   required>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <label for="tipo-cliente" class="form-label">Tipo de conta</label>
+                            <select class="form-select" id="tipo-cliente" required>
+                                <option value="" selected disabled>Selecione...</option>
+                                <option value="A">Cliente A</option> 
+                                <option value="B">Cliente B</option> 
+                                <option value="C">Cliente C</option>    
+                            </select>
+                        </div>
+
+                        <div class="col-md-5 mb-3">
+                            <label for="produto-apple" class="form-label">Produto Apple</label>
+                            <select class="form-select" id="produto-apple" required >
+                                <option value="" selected disabled>Selecione...</option>
+                                <option value="8999.99">MacBook Air M3 - R$ 8.999,99</option> 
+                                <option value="7499.0">iPhone 15 Pro - R$ 7.499,00</option> 
+                                <option value="6299.0">iPad Air 5ª Geração - R$ 6.299,00</option> 
+                                <option value="4499.9">Apple Watch Series 9 - R$ 4.499,90</option> 
+                                <option value="2499.9">AirPods Pro 2ª Geração - R$ 2.499,90</option> 
+                            </select>
+                        </div>
+
+                        <div class="col-md-3 mb-3">
+                            <label for="num-parcelas" class="form-label">Número de parcelas</label>
+                            <select class="form-select" id="num-parcelas" required>
+                                <option value="" selected disabled>Selecione...</option>
+                                <option value="1">1</option> 
+                                <option value="2">2</option> 
+                                <option value="3">3</option> 
+                                <option value="4">4</option> 
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100"> Finalizar Compra </button>
+                </form>
+            </section>
+
+            <section class="mt-5">
+                <h2 class="h4">Vendas Registradas</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Nome: </th>
+                                <th>Email: </th>
+                                <th>Produto: </th>
+                                <th>Tipo Cliente: </th>
+                                <th>Número Parcelas:</th>
+                                <th>Preço Original: </th>
+                                <th>Desconto: </th>
+                                <th>Valor Final: </th>
+                                <th>Parcelamento:</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela-resultados">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
